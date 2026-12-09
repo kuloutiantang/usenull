@@ -1,0 +1,24 @@
+# 编辑器文件
+.vscode
+.cursor
+.idea
+.vs
+.qoder
+.lingma
+.gemini
+.qwen
+.trae
+.codex
+.kilocode
+
+# 插件
+*-folder-alias.json
+
+# 通用
+# desktop.ini
+nul
+
+# 项目
+/.ai.log/
+/.log/
+/ZY/

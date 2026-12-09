@@ -1,0 +1,17 @@
+/** @format */
+
+{
+	"folders": [
+		{
+			"path": ".",
+			"name": "主项目",
+		},
+		{
+			"path": "./DM/usenull",
+			"name": "AI 编排",
+		},
+	],
+	"trae": {
+		"workspaceId": "e64705007e228a01cb55df35fd815638"
+	},
+}
