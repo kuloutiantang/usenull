@@ -1,0 +1,16 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "AGENTS.环境.md",
+    "AGENTS.代码风格规范.md",
+    "AGENTS.流程规范.md",
+    "DM/README.md",
+    "FX/README.md",
+    "JH/README.md",
+    "CS/README.md",
+    "WD/README.md",
+    "ZY/README.md",
+    "GZ/README.md",
+    ".ai.log/README.md"
+  ]
+}

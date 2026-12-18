@@ -10,6 +10,7 @@
 .trae
 .codex
 .kilocode
+opencode.json
 
 # 插件
 *-folder-alias.json

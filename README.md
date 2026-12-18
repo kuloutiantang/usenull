@@ -46,7 +46,7 @@
 
 ## 内置工具：use-all / use-null
 
-工具本体位于 `DM/usenull/`，当前版本以 `DM/usenull/manifest.json` 为准（`26.9.0`）。两个命令在**当前目录**（项目根）上工作：
+工具本体位于 `DM/usenull/`，当前版本以 `DM/usenull/manifest.json` 为准（`26.10.0`）。两个命令在**当前目录**（项目根）上工作：
 
 | 命令 | 说明 |
 | --- | --- |

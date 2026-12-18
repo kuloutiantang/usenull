@@ -16,7 +16,7 @@
    5. .gitignore（由模板 .gitignore.bak 生成）
    6. AGENTS.环境.md（检测本机环境生成；内容相同则跳过）
  不做（需要时再跑 use-all 补齐）：
-   AGENTS.代码风格规范.md 等完整规则、CLAUDE.md、各目录 README 说明、
+   AGENTS.代码风格规范.md 等完整规则、CLAUDE.md、各目录 README 说明、opencode.json、
    .log 目录、.agents/skills 目录（不处理）、Agent 启动器（仅 use-all 分发）、旧体系迁移清理。
  变更日志：写入项目 .ai.log/骨架日志-<时间戳>.md。
  写入策略：幂等只增——已存在的目录/文件一律跳过，绝不覆盖。

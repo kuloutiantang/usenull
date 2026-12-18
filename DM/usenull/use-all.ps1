@@ -127,6 +127,7 @@ $projectRoot = (Get-Item (Get-Location)).FullName
 $overwriteFiles = @(
     "AGENTS.md", "CLAUDE.md", "AGENTS.代码风格规范.md", "AGENTS.流程规范.md",
     "JH/README.md", "FX/README.md", "CS/README.md", "WD/README.md", "ZY/README.md", "GZ/README.md",
+    "opencode.json",
     ".ai.log/README.md",
     "启动Agent.cmd"
 )
@@ -566,19 +567,6 @@ foreach ($residual in @(".opencode", ".lingma", ".claude", ".playwright", ".play
         }
     }
 }
-$opencodeJson = Join-Path $projectRoot "opencode.json"
-if (Test-Path $opencodeJson) {
-    if ($DryRun) {
-        Write-Act "废弃" "opencode.json（工具残留，执行时删除）"
-    } else {
-        if (Remove-PathForce $opencodeJson) {
-            $stat.discarded++; Write-Act "废弃" "opencode.json（已删除）"
-        } else {
-            Write-Act "保留" "opencode.json（删除失败，请手动处理）"
-        }
-    }
-}
-
 # 工具工作数据归档 → .ai.log/（统一动作）
 foreach ($archiveItem in @(".sisyphus", ".continue-here.md")) {
     $ap = Join-Path $projectRoot $archiveItem
@@ -651,7 +639,6 @@ $handledNames[".playwright-cli"] = $true
 $handledNames[".sisyphus"] = $true
 $handledNames[".continue-here.md"] = $true
 $handledNames[".agents"] = $true
-$handledNames["opencode.json"] = $true
 if (Test-Path (Join-Path $projectRoot ".ruler")) {
     foreach ($n in $rulerDirs) { $handledNames[$n] = $true }
     foreach ($n in $rulerFiles) { $handledNames[$n] = $true }
